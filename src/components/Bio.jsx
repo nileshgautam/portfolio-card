@@ -11,8 +11,9 @@ function Bio() {
             <h3>Skills</h3>
             <div className="skills-container">
                 {skills.map((skill, index) => {
-                    <span key={index} className="skill-tag">{skill}</span>
-
+                    return (
+                        <span key={index} className="skill-tag">{skill}</span>
+                    );
                 })}
             </div>
 

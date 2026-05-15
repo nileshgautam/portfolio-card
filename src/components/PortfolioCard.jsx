@@ -10,7 +10,7 @@ function PortfolioCard() {
     return (
         <div className="portfolio-card">
             <Header />
-            <div className="cart-content">
+            <div className="card-content">
                 <Avatar />
                 <PersonalInfo />
                 <Bio />

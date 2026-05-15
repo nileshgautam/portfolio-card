@@ -10,11 +10,11 @@ function App() {
 
   //3. JavaScript Logic gose here.
 
-  const message = "Hello from component!";
+  // const message = "Hello from component!";
 
   // 4. Return JSX (the UI)
   return (
-    <div className="App" id='center'>
+    <div className="App">
       <PortfolioCard />
     </div>
   )

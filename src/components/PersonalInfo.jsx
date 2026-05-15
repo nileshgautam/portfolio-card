@@ -1,7 +1,7 @@
 //  components/PersonalInfo.jsx
 
 function PersonalInfo() {
-    const name = "Alex Johnson";
+    const name = "Nilesh Gautam";
     const role = "Frontend Developer";
     const location = "Noida, UP, India";
     const email = "nilesh.gautam@appaventurez.com";
